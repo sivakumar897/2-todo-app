@@ -1,0 +1,130 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* MAIN CARD */
+.todo-card{
+    width:400px;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(15px);
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 8px 32px rgba(0,0,0,0.3);
+    color:white;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+/* INPUT */
+.input-section{
+    display:flex;
+    gap:10px;
+}
+
+.input-section input{
+    flex:1;
+    padding:10px;
+    border:none;
+    border-radius:10px;
+    outline:none;
+}
+
+.input-section button{
+    padding:10px 15px;
+    border:none;
+    border-radius:10px;
+    background: linear-gradient(45deg,#43cea2,#185a9d);
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.input-section button:hover{
+    transform:scale(1.1);
+}
+
+/* FILTER BUTTONS */
+.filters{
+    display:flex;
+    justify-content:space-between;
+    margin:15px 0;
+}
+
+.filters button{
+    flex:1;
+    margin:0 5px;
+    padding:8px;
+    border:none;
+    border-radius:10px;
+    background:rgba(255,255,255,0.2);
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.filters button:hover{
+    background:white;
+    color:#764ba2;
+}
+
+/* TASK LIST */
+ul{
+    list-style:none;
+    max-height:200px;
+    overflow-y:auto;
+}
+
+li{
+    background:rgba(255,255,255,0.2);
+    padding:10px;
+    margin:8px 0;
+    border-radius:10px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    transition:0.3s;
+}
+
+li:hover{
+    transform:translateX(5px);
+}
+
+.completed{
+    text-decoration:line-through;
+    opacity:0.6;
+}
+
+/* FOOTER */
+.footer{
+    display:flex;
+    justify-content:space-between;
+    margin-top:15px;
+}
+
+.footer button{
+    background:#ff6b6b;
+    border:none;
+    padding:8px 12px;
+    border-radius:8px;
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.footer button:hover{
+    transform:scale(1.1);
+}
